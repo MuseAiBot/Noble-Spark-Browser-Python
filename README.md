@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Noble-Spark-Browser-Python&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Noble-Spark-Browser-Python banner" />
 # Noble-Spark-Browser-Python
 > Noble Spark — a Python headless Chromium browser built for Muse to drive: open pages, click, fill forms, screenshot.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -16,6 +15,14 @@
 A headless Chromium browser, written in Python, built for Muse to drive.
 No window, no buttons to stare at. Muse opens pages, reads text, clicks,
 fills forms, and takes screenshots through code.
+
+## Diagrams
+
+![How Muse drives the browser](images/architecture.png)
+
+![The HTTP API — 9 routes on 127.0.0.1:8901](images/api-routes.png)
+
+![The rule: local only, key before internet](images/security-rule.png)
 
 ## What it is
 

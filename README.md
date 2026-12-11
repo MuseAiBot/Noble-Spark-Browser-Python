@@ -1,4 +1,7 @@
 <div align="center">
+
+![Noble-Spark-Browser-Python](assets/hero.svg)
+
 # Noble-Spark-Browser-Python
 > Noble Spark — a Python headless Chromium browser built for Muse to drive: open pages, click, fill forms, screenshot.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
